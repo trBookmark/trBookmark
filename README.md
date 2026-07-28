@@ -19,7 +19,6 @@
 ## Currently Learning
 
 ![Docker](https://skillicons.dev/icons?i=docker)
-![Laravel](https://skillicons.dev/icons?i=laravel)
 
 Laravel 13 / Docker（Laravel Sail）/ Filament v5
 
