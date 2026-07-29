@@ -1,7 +1,7 @@
 # trBookmark
 
-社内SEとして PHP / Laravel / WordPress を中心にバックエンドからフロントエンドまで、
-独学でWeb開発を手掛けて10年。フルスタック方向に学習中。
+PHP / Laravel / WordPress を中心に、バックエンドからフロントエンドまで
+一貫して手掛けてきたWebエンジニアです。独学で開発を続けて10年。
 
 ---
 
@@ -20,7 +20,7 @@
 
 ![Docker](https://skillicons.dev/icons?i=docker)
 
-Laravel 13 / Docker（Laravel Sail）/ Filament v5
+Docker（Laravel Sail）/ Filament v5
 
 ## Portfolio
 
